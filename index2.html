@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cities Array</title>
+</head>
+<body>
+  <h1>Cities Array Operations</h1>
+
+  <script>
+    // Initial array of 5 cities
+    let cities = ["Delhi", "Mumbai", "Chennai", "Kolkata", "Bangalore"];
+
+    // Display original array
+    console.log("Original Cities:", cities);
+
+    // 1. Total number of cities
+    console.log("Total Cities:", cities.length);
+
+    // 2. Add a new city at the end
+    cities.push("Hyderabad");
+    console.log("After Adding City:", cities);
+
+    // 3. Remove the first city
+    cities.shift();
+    console.log("After Removing First City:", cities);
+
+    // 4. Find index of a specific city
+    let searchCity = "Hyderabad";
+    let index = cities.indexOf(searchCity);
+
+    if (index !== -1) {
+      console.log("Index of " + searchCity + ":", index);
+    } else {
+      console.log(searchCity + " Not Found");
+    }
+  </script>
+
+</body>
+</html>
